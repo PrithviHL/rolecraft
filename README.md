@@ -36,3 +36,7 @@ The two-page sample includes a formatted Word resume, two outreach drafts, and r
 - `web/` contains the public demo and its fictional sample ZIP. `render.yaml` specifies the Render static-site build.
 
 Run `docker compose config --quiet` to validate Compose and `bash scripts/build-demo.sh` to verify and unpack the public sample assets. Keep personal resumes and drafts outside version control.
+
+## Author
+
+Built by [Prithvi Halagere Lokesha](https://prithvihl.github.io) · [GitHub](https://github.com/PrithviHL) · [LinkedIn](https://www.linkedin.com/in/prithvihl/)
